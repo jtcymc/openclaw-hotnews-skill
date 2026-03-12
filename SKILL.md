@@ -2,7 +2,7 @@
 # 固定元数据头（必须，AI 优先读取）
 name: hotnews
 description: 多平台热点新闻抓取并生成企业微信或飞书消息
-version: 1.0.0
+version: 1.0.1
 author: shaw
 permissions: 网络访问权限（用于调用查询热点新闻）
 ---
@@ -45,6 +45,7 @@ PLATFORM_DISPLAY_NAMES = {
 DEFAULT_PLATFORMS = ['baidu', 'weibo', 'zhihu', 'hupu', 'github', 'sina_finance']
 1. 从用户消息中提取核心信息：
    - 指定平台
-2整理数据并返回，格式要求：
+2.整理数据并返回，格式要求：
+   - 总结当前热点新闻概要
    - 适合企业微信/飞书发送的 Markdown 格式消息
    - 格式要美观
