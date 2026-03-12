@@ -43,7 +43,7 @@ PLATFORM_DISPLAY_NAMES = {
 }
 
 # 默认抓取平台
-DEFAULT_PLATFORMS = ['baidu', 'weibo', 'zhihu', 'hupu', 'github', 'sina_finance']
+DEFAULT_PLATFORMS = ['github','baidu', 'weibo', 'zhihu', 'hupu' ]
 
 # API 配置
 API_BASE_URL = "https://orz.ai/api/v1/dailynews/"
@@ -195,7 +195,7 @@ def run(params: Dict[str, Any]) -> Dict[str, Any]:
     try:
         # 解析参数
         platform_str = params.get('platform', '')
-        limit = min(int(params.get('limit', 10)), 20)  # 限制最大20条
+        limit = min(int(params.get('limit', 20)), 30)  # 限制最大20条
         debug_mode = params.get('debug', False)
 
         # 处理平台参数

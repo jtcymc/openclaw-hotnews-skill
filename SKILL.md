@@ -49,3 +49,4 @@ DEFAULT_PLATFORMS = ['baidu', 'weibo', 'zhihu', 'hupu', 'github', 'sina_finance'
    - 总结当前热点新闻概要
    - 适合企业微信/飞书发送的 Markdown 格式消息
    - 格式要美观
+   - 消息过长可以分成多条消息
