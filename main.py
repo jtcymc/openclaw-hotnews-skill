@@ -43,7 +43,7 @@ PLATFORM_DISPLAY_NAMES = {
 }
 
 # 默认抓取平台
-DEFAULT_PLATFORMS = ['github','baidu', 'weibo', 'zhihu', 'hupu' ]
+DEFAULT_PLATFORMS = ['baidu', 'weibo', 'zhihu', 'hupu', 'github']
 
 # API 配置
 API_BASE_URL = "https://orz.ai/api/v1/dailynews/"
